@@ -16,7 +16,7 @@ jobs:
 
       - name: Generate HTB SVG
         env:
-          HTB_TOKEN: ${{ secrets.HTB_TOKEN }}   # hanya jika diperlukan
+          HTB_TOKEN: ${{ secrets.HTB_TOKEN }}
         run: python3 generate_htb.py
 
       - name: Commit and Push
