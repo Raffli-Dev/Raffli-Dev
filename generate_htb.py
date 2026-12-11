@@ -2,7 +2,9 @@ import urllib.request
 import json
 
 USER_ID = "1904110"
-URL = f"https://hackthebox.com{USER_ID}"
+HOST = "https://hackthebox.com"
+PATH = f"/api/v4/profile/basic/{USER_ID}"
+URL = f"https://{HOST}{PATH}"
 
 req = urllib.request.Request(URL, headers={'User-Agent': 'Mozilla/5.0'})
 with urllib.request.urlopen(req) as response:
@@ -15,7 +17,8 @@ user_owns = data.get('user_owns', 0)
 system_owns = data.get('system_owns', 0)
 ranking = data.get('ranking', 'N/A')
 
-svg_content = f"""<svg width="420" height="150" viewBox="0 0 420 150" xmlns="http://w3.org">
+svg_ns = "http://w3.org"
+svg_content = f"""<svg width="420" height="150" viewBox="0 0 420 150" xmlns="{svg_ns}">
   <rect width="420" height="150" rx="10" fill="#141d2b" stroke="#9fef00" stroke-width="2"/>
   <text x="20" y="35" fill="#9fef00" font-family="monospace" font-size="18" font-weight="bold">HTB // {name}</text>
   <text x="20" y="65" fill="#ffffff" font-family="monospace" font-size="14">Rank        : {rank} (#{ranking})</text>
