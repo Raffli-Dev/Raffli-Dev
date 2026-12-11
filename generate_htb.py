@@ -2,7 +2,7 @@ import urllib.request
 import json
 
 USER_ID = "1904110"
-HOST = "https://hackthebox.com"
+HOST = "labs.hackthebox.com"
 PATH = f"/api/v4/profile/basic/{USER_ID}"
 URL = f"https://{HOST}{PATH}"
 
