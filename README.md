@@ -16,10 +16,13 @@
 
 ## Certified 
 
-### CyberWarFare Labs
 <p align="center">
   <a href="https://labs.cyberwarfare.live/credential/achievement/6ac72a10058903f534fb642c">
     <img src="https://cwl-main-website.s3.us-east-1.amazonaws.com/images/C3SA-01-desktop.webp" alt="Certified Cyber Security Analyst (C3SA)" width="120">
+  </a>
+  &nbsp;&nbsp;
+  <a href="https://labs.cyberwarfare.live/credential/achievement/6afc33edad503cfdbcc3eef1">
+    <img src="https://cwl-main-website.s3.us-east-1.amazonaws.com/images/BTF-01-desktop.webp" alt="BTF Certification" width="120">
   </a>
 </p>
 
