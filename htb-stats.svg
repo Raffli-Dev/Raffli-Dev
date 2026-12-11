@@ -1,0 +1,76 @@
+<svg width="850" height="320" viewBox="0 0 850 320" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b101e" />
+      <stop offset="100%" stop-color="#131a26" />
+    </linearGradient>
+    <linearGradient id="cardGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1a2332" stop-opacity="0.9" />
+      <stop offset="100%" stop-color="#141b26" stop-opacity="0.9" />
+    </linearGradient>
+    <linearGradient id="greenGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#9fef00" />
+      <stop offset="100%" stop-color="#78b800" />
+    </linearGradient>
+    <linearGradient id="purpleGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#c084fc" />
+      <stop offset="100%" stop-color="#7e22ce" />
+    </linearGradient>
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="4" result="blur" />
+      <feComposite in="SourceGraphic" in2="blur" operator="over" />
+    </filter>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#2d3b52" stroke-width="1" opacity="0.3"/>
+    </pattern>
+  </defs>
+
+  <rect width="850" height="320" rx="16" fill="url(#bgGrad)" />
+  <rect width="850" height="320" rx="16" fill="url(#grid)" />
+  <rect width="850" height="320" rx="16" fill="none" stroke="#2d3b52" stroke-width="2" />
+
+  <!-- Logo HTB (Base64) -->
+  <image href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAALQAAAC0CAMAAAAKE/YAAAAAJFBMVEVMaXGf7wCf7wCf7wCf7wCf7wCf7wCf7wCf7wCf7wCf7wCf7wABZKklAAAAC3RSTlMA9kflJRCVbrnSNPnwta0AAAAJcEhZcwAACxIAAAsSAdLdfvwAAAUkSURBVHic7Z3beuMgDITD0Qbe/333S9NNk9qGEUhAdtF1Y0/h93AScLutWNE7nN683+LtkyJ6lVJKxn+ObOvNXfJDtr19QrgtpJcImxutqBhO719k/ITatfsImH/J9vEzYH4PMy3av2B+jzAl2keY50c7nsE8N9r2CuZ50XY5mOdE2xVgnhHtWIb5l+zhaIMwz4Q2AeZZ0KbBPAfaZJjHo10F81i0q2EeiDYCs/HAH6ldTwTznVioOlQXtO1mYG+AwDebNNpQ6b2gCrlikEUbg/m15DBGdj0W5sP7EZ6SFNrQy09rGmqGJNCGqvmquXBj0Ebemqti1x9tEOZsQVnfFe16mN9D793QboK54lGJAW0IZphFC9lfI9oRAZFUNBGyvwa0oXKh9oqdKNpinTQnhzYIc9VHY70I2vwwvwfGCKkaRWCuYQRHu1OTa5GSQWuzX+cmIvYHlY4WJ4Nsf0XVMXTtsDto+FZQbffiI5gntCzgUyFfsduAQaguM+Jzv3dhxEyWKzISciUVzZhBsy3Yn8l9RTpXUUpyeiJmPyal/yvRSRAPn8ejQfS4D1G1iB5leapN9JDGJTWL7t+MJwbRvTtMiUd0z64po2iOQYDH18eYRPcZbrGLlh/Yioiutj9LXTllFS04WSMoWmpaTFi0xARkB9GUqV5flwYgIJp3Up1DdMBexLV8kU7fSBRtNFilLAtF6avSjiqooi388TQvyaXvZ1jDIPpuU9Ar2xY/09/Gikc0XlL1y8zp58dcomEmTxb0cZhvN2bR8NdfkTqR3v9ZTtE1jMA2t71gxSoar2pKOlA6fMDMokn2R7I5UdEE+yPZnKxotkzCa4+UEA2uMiJhThtRGdHkMR6tSyslmoORcNUxFBPdnNdrrrvggqKbMqhVbkAsKhq2v0Pk+96yoivRDoVRjrToCvszxakSedFE+1PAyL2HaPZtULaHaO4NZ7aPaN6tfbaX6LL97fAMaz/Rd7QzjBjChF9P0Rn7M7S8r66i7/Z3pnmnrc/0Fn06hZl95RL9HaukwVhMI7E+xGcsyzvGwuMZC49jLDyesfA4xsLjGQuPYyw8nrHwOMbC4xkLj2MsPJ6x8JgUD0XM3GUQ7bbWbDHq5t9m0e5sCYeeAUnK3G0VHU9XFGrSNglbz9tE24t5+bpcUzhzt0W0u1wlq0yQRTN3G0Tr6/XI6qxebD2tWrTNrepln3B0SCojlaJdfv00u4nS5ZfVAPurEu1KK9XZ7aq3o68T7a9GdCwunGY3BpeKumx/dNG2fLxAlg5s43gWbapoByQDqI1hbT5nf0TRGjmsrKgZe9C1/ZFEWyB5AW0gkCq7YoQg2iFkELprGCOuRbRDyCBuaavN30BFRyA9jr55ECmJE/vDRFvkTMaqrbxVaCOiHTPMzfYHiNb8MDfaX1G0BWyu9Sg3KiMF0Q54HMeNGcBH8wJgVrRDThBgOiWCYn850RGwOcZDC3D7uxZtAZvjPR4CRvtKtINg5j6IA7S/C9EagFnkPNaI2N95ipuv7cq0R3Vi+tgzhrOZmfMeVB659uX0PTebZV9O9xPKxfduTXve/iOC+NHkjDcbDLoDo+UOiUeofcBtI21oq1H3ujSgHQbeoFPJiBl7V1ENI2r41Tngmaojrrvgs78wyXVQBLRN18aE57hgP5FkzP7UHDBTBjZqikvCaAObMM33Bw9szGwwlwc2EzQmVPubFeac/U0M85X9TdWYlCL63RgT5of5PZy19kPAWPGPxR+T5fnfPCqQaQAAAABJRU5ErkJggg==" x="680" y="25" width="40" height="40" preserveAspectRatio="xMaxYMid meet" />
+
+  <circle cx="45" cy="45" r="22" fill="#1a2332" stroke="#9fef00" stroke-width="2" />
+  <circle cx="45" cy="45" r="18" fill="url(#greenGrad)" opacity="0.2" />
+  <text x="45" y="51" fill="#9fef00" font-family="monospace" font-size="18" font-weight="bold" text-anchor="middle">R</text>
+  
+  <text x="85" y="42" fill="#ffffff" font-family="'Segoe UI', Ubuntu, sans-serif" font-size="22" font-weight="bold">raffli <tspan fill="#8b949e" font-size="16" font-weight="normal">#ID</tspan></text>
+  <rect x="85" y="52" width="70" height="20" rx="4" fill="#2d3b52" />
+  <text x="120" y="66" fill="#9fef00" font-family="monospace" font-size="11" font-weight="bold" text-anchor="middle">HACKER</text>
+
+  <!-- KARTU 1 -->
+  <rect x="20" y="100" width="260" height="200" rx="12" fill="url(#cardGrad)" stroke="#2d3b52" />
+  <text x="40" y="135" fill="#8b949e" font-family="monospace" font-size="13">LEVEL</text>
+  <text x="40" y="175" fill="#ffffff" font-family="monospace" font-size="36" font-weight="bold">61</text>
+  <rect x="40" y="195" width="220" height="10" rx="5" fill="#2d3b52" />
+  <rect x="40" y="195" width="153.77969762419005" height="10" rx="5" fill="url(#greenGrad)" filter="url(#glow)" />
+  <text x="260" y="188" fill="#8b949e" font-family="monospace" font-size="12" text-anchor="end">1424/1852</text>
+  <rect x="40" y="220" width="220" height="60" rx="8" fill="#111927" stroke="#2d3b52" />
+  <text x="55" y="245" fill="#ffffff" font-family="'Segoe UI', Ubuntu, sans-serif" font-size="16" font-weight="bold">Hacker</text>
+  <text x="55" y="265" fill="#8b949e" font-family="monospace" font-size="11">HTB Rank</text>
+  <text x="230" y="255" fill="#9fef00" font-family="monospace" font-size="14" text-anchor="end">◇◇◇</text>
+
+  <!-- KARTU 2 -->
+  <rect x="295" y="100" width="260" height="200" rx="12" fill="url(#cardGrad)" stroke="#2d3b52" />
+  <polygon points="425,125 450,139 450,167 425,181 400,167 400,139" fill="#111927" stroke="url(#purpleGrad)" stroke-width="3" filter="url(#glow)"/>
+  <text x="425" y="157" fill="#ffffff" font-family="monospace" font-size="18" font-weight="bold" text-anchor="middle">S12</text>
+  <text x="425" y="200" fill="#a855f7" font-family="monospace" font-size="12" font-weight="bold" text-anchor="middle">PLATINUM TIER</text>
+  <text x="425" y="230" fill="#ffffff" font-family="monospace" font-size="24" font-weight="bold" text-anchor="middle">#1443</text>
+  <text x="315" y="245" fill="#8b949e" font-family="monospace" font-size="12">POINTS</text>
+  <text x="315" y="270" fill="#9fef00" font-family="monospace" font-size="20" font-weight="bold">207</text>
+  <text x="535" y="245" fill="#8b949e" font-family="monospace" font-size="12" text-anchor="end">FLAGS</text>
+  <text x="535" y="270" fill="#ffffff" font-family="monospace" font-size="20" font-weight="bold" text-anchor="end">12/18</text>
+
+  <!-- KARTU 3 -->
+  <rect x="570" y="100" width="260" height="200" rx="12" fill="url(#cardGrad)" stroke="#2d3b52" />
+  <text x="590" y="135" fill="#8b949e" font-family="monospace" font-size="12">MACHINES</text>
+  <text x="590" y="165" fill="#ffffff" font-family="monospace" font-size="22" font-weight="bold">129<tspan fill="#8b949e" font-size="14" font-weight="normal">/565</tspan></text>
+  <line x1="590" y1="180" x2="810" y2="180" stroke="#2d3b52" stroke-width="1" />
+  <text x="590" y="205" fill="#8b949e" font-family="monospace" font-size="12">SHERLOCKS</text>
+  <text x="590" y="235" fill="#ffffff" font-family="monospace" font-size="22" font-weight="bold">2<tspan fill="#8b949e" font-size="14" font-weight="normal">/333</tspan></text>
+  <line x1="590" y1="250" x2="810" y2="250" stroke="#2d3b52" stroke-width="1" />
+  <text x="590" y="275" fill="#8b949e" font-family="monospace" font-size="12">CHALLENGES</text>
+  <text x="590" y="295" fill="#ffffff" font-family="monospace" font-size="22" font-weight="bold">9<tspan fill="#8b949e" font-size="14" font-weight="normal">/867</tspan></text>
+</svg>
