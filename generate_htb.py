@@ -1,7 +1,7 @@
 import urllib.request
 import json
 
-USER_ID = "1984128"
+USER_ID = "1904110"
 URL = f"https://hackthebox.com{USER_ID}"
 
 req = urllib.request.Request(URL, headers={'User-Agent': 'Mozilla/5.0'})
