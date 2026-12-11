@@ -155,6 +155,6 @@ svg = f'''<svg width="850" height="320" viewBox="0 0 850 320" xmlns="{svg_ns}">
   <text x="590" y="295" fill="#ffffff" font-family="monospace" font-size="22" font-weight="bold">9<tspan fill="#8b949e" font-size="14" font-weight="normal">/867</tspan></text>
 </svg>'''
 
-with open("htb-stats.svg", "w", encoding="utf-8") as f:
+with open("htb-stats-template.svg", "w", encoding="utf-8") as f:
     f.write(svg)
-print("htb-stats.svg berhasil dibuat dengan desain baru.")
+print("htb-stats-template.svg berhasil dibuat dengan desain baru.")
