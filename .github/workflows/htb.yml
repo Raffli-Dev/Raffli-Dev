@@ -1,0 +1,20 @@
+name: Update HTB Stats Card
+on:
+  schedule:
+    - cron: '0 0 * * *' # Update otomatis setiap hari jam 00:00 UTC
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Generate HTB SVG
+        run: python3 generate_htb.py
+      - name: Commit and Push
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@https://github.com"
+          git add htb-stats.svg
+          git commit -m "Update HTB stats" || exit 0
+          git push
