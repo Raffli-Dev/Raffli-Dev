@@ -33,6 +33,10 @@
   <a href="https://hackviser.com/verify?id=HV-CORE-MYCF40WK">
     <img src="https://storage.hackviser.com/file/hackviser-prod/certificates/b362c3409a5040758adbed846da1171c.webp" alt="Hackviser HV-CORE-MYCF40WK" height="120">
   </a>
+  &nbsp;&nbsp;
+  <a href="https://github.com/Raffli-Dev/Raffli-Dev/blob/main/Puppet.pdf">
+    <img src="https://app.hackthebox.com/images/icons/ic-prolabs/ic-puppet-overview.png" alt="Hackthebox Pro Labs Puppet" height="120">
+  </a>
 </p>
 
 
