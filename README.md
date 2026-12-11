@@ -38,7 +38,9 @@
 
 
 <!--HTB Profile-->
-<img src="https://raw.githubusercontent.com/Raffli-Dev/Raffli-Dev/main/htb-stats.svg" alt="HTB Stats">
+<a href="https://app.hackthebox.com/public/users/1904110">
+    <img src="https://raw.githubusercontent.com/Raffli-Dev/Raffli-Dev/main/htb-stats.svg" alt="Hackthebox Stats">
+  </a>
 
 
 <picture>
