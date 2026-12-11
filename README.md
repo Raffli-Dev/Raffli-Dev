@@ -45,4 +45,4 @@
 </picture>
 
 <!--HTB Profile-->
-![HTB Stats](./htb-stats.svg)
+<img src="https://raw.githubusercontent.com/USERNAME/USERNAME/main/htb-stats.svg" alt="HTB Stats">
