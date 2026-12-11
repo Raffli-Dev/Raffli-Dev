@@ -1,0 +1,7 @@
+<svg width="420" height="150" viewBox="0 0 420 150" xmlns="http://www.w3.org/2000/svg">
+  <rect width="420" height="150" rx="10" fill="#141d2b" stroke="#9fef00" stroke-width="2"/>
+  <text x="20" y="35" fill="#9fef00" font-family="monospace" font-size="18" font-weight="bold">HTB // raffli</text>
+  <text x="20" y="65" fill="#ffffff" font-family="monospace" font-size="14">Rank        : Hacker (#795)</text>
+  <text x="20" y="90" fill="#ffffff" font-family="monospace" font-size="14">Points      : 207</text>
+  <text x="20" y="115" fill="#a4b1cd" font-family="monospace" font-size="14">System Owns : 60  |  User Owns : 69</text>
+</svg>
