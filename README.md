@@ -44,5 +44,5 @@
   <img alt="Pac-Man contribution graph" src="https://raw.githubusercontent.com/Raffli-Dev/Raffli-Dev/output/pacman-contribution-graph.svg">
 </picture>
 
-<!--Test-->
-![Alt text](https://spotify-recently-played-readme.vercel.app/api?user=31fhclwxpdymfy7p32wboxdcvgay&width=800)
+<!--HTB Profile-->
+![HTB Stats](./htb-stats.svg)
