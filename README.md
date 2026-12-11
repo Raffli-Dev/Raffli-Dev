@@ -31,7 +31,7 @@
   </a>
   &nbsp;&nbsp;
   <a href="https://hackviser.com/verify?id=HV-CORE-MYCF40WK">
-    <img src="https://storage.hackviser.com/file/hackviser-prod/certificates/b362c3409a5040758adbed846da1171c.webp" alt="Hackviser HV-CORE-MYCF40WK" height="28">
+    <img src="https://storage.hackviser.com/file/hackviser-prod/certificates/b362c3409a5040758adbed846da1171c.webp" alt="Hackviser HV-CORE-MYCF40WK" height="120">
   </a>
 </p>
 
