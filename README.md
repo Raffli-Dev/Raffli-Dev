@@ -37,6 +37,10 @@
   <a href="https://github.com/Raffli-Dev/Raffli-Dev/blob/main/Puppet.pdf">
     <img src="https://app.hackthebox.com/images/icons/ic-prolabs/ic-puppet-overview.png" alt="Hackthebox Pro Labs Puppet" height="120">
   </a>
+  &nbsp;&nbsp;
+  <a href="https://github.com/Raffli-Dev/Raffli-Dev/blob/main/Mythical.pdf">
+    <img src="https://app.hackthebox.com/images/icons/ic-prolabs/ic-mythical-overview.png" alt="Hackthebox Pro Labs Puppet" height="120">
+  </a>
 </p>
 
 
