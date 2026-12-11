@@ -21,7 +21,6 @@ def fetch_api(path):
         return {}
 
 # --- PENGAMBILAN DATA ---
-# (Sesuaikan dengan endpoint yang valid saat ini)
 basic_res = fetch_api(f"/user/profile/basic/{USER_ID}")
 profile = basic_res.get("profile", {})
 
@@ -29,7 +28,7 @@ summary_res = fetch_api(f"/user/profile/summary")
 user_info = fetch_api("/user/info").get("info", {})
 sherlock_res = fetch_api(f"/user/profile/progress/sherlocks/{USER_ID}")
 
-# Nilai Default (jika API gagal / kosong)
+# Nilai Default
 name = profile.get("name", "raffli")
 rank = profile.get("rank", "Master")
 global_ranking = profile.get("ranking", "N/A")
@@ -38,8 +37,9 @@ level = user_info.get("level") or 61
 xp_current = user_info.get("current_xp") or 1424
 xp_next = user_info.get("next_level_xp") or 1852
 
-# Perhitungan XP Progress (%)
+# Perhitungan XP Progress
 xp_percent = min((xp_current / xp_next) * 100, 100) if xp_next > 0 else 0
+xp_bar_width = (xp_percent / 100) * 200
 
 # Statistik
 machines_owned = profile.get("user_owns", 0) + profile.get("system_owns", 0)
@@ -48,8 +48,8 @@ sherlocks_owned = sherlock_res.get("owned", 2) if isinstance(sherlock_res, dict)
 # --- PEMBUATAN SVG ---
 svg_ns = "http://www.w3.org/2000/svg"
 
-# Lebar bar XP (maksimal 200px)
-xp_bar_width = (xp_percent / 100) * 200
+# Logo HTB Baru
+htb_logo_url = "https://resources.hackthebox.com/hubfs/HacktheBox%20Logo.png"
 
 svg = f'''<svg width="850" height="320" viewBox="0 0 850 320" xmlns="{svg_ns}">
   <defs>
@@ -89,6 +89,9 @@ svg = f'''<svg width="850" height="320" viewBox="0 0 850 320" xmlns="{svg_ns}">
   <rect width="850" height="320" rx="16" fill="none" stroke="#2d3b52" stroke-width="2" />
 
   <!-- HEADER -->
+  <!-- Logo HTB di Pojok Kanan Atas -->
+  <image href="{htb_logo_url}" x="680" y="25" width="140" height="40" preserveAspectRatio="xMaxYMid meet" />
+
   <!-- Avatar Placeholder -->
   <circle cx="45" cy="45" r="22" fill="#1a2332" stroke="#9fef00" stroke-width="2" />
   <circle cx="45" cy="45" r="18" fill="url(#greenGrad)" opacity="0.2" />
@@ -114,7 +117,6 @@ svg = f'''<svg width="850" height="320" viewBox="0 0 850 320" xmlns="{svg_ns}">
   <rect x="40" y="220" width="220" height="60" rx="8" fill="#111927" stroke="#2d3b52" />
   <text x="55" y="245" fill="#ffffff" font-family="'Segoe UI', Ubuntu, sans-serif" font-size="16" font-weight="bold">{rank}</text>
   <text x="55" y="265" fill="#8b949e" font-family="monospace" font-size="11">HTB Rank</text>
-  <!-- Diamond Icons Placeholder -->
   <text x="230" y="255" fill="#9fef00" font-family="monospace" font-size="14" text-anchor="end">◇◇◇</text>
 
   <!-- KARTU 2: SEASON & POINTS (Tengah) -->
@@ -136,25 +138,20 @@ svg = f'''<svg width="850" height="320" viewBox="0 0 850 320" xmlns="{svg_ns}">
   <!-- KARTU 3: STATISTIK (Kanan) -->
   <rect x="570" y="100" width="260" height="200" rx="12" fill="url(#cardGrad)" stroke="#2d3b52" />
   
-  <!-- Machines -->
   <text x="590" y="135" fill="#8b949e" font-family="monospace" font-size="12">MACHINES</text>
   <text x="590" y="165" fill="#ffffff" font-family="monospace" font-size="22" font-weight="bold">{machines_owned}<tspan fill="#8b949e" font-size="14" font-weight="normal">/565</tspan></text>
   
-  <!-- Line Separator -->
   <line x1="590" y1="180" x2="810" y2="180" stroke="#2d3b52" stroke-width="1" />
   
-  <!-- Sherlocks -->
   <text x="590" y="205" fill="#8b949e" font-family="monospace" font-size="12">SHERLOCKS</text>
   <text x="590" y="235" fill="#ffffff" font-family="monospace" font-size="22" font-weight="bold">{sherlocks_owned}<tspan fill="#8b949e" font-size="14" font-weight="normal">/333</tspan></text>
 
-  <!-- Line Separator -->
   <line x1="590" y1="250" x2="810" y2="250" stroke="#2d3b52" stroke-width="1" />
   
-  <!-- Challenges -->
   <text x="590" y="275" fill="#8b949e" font-family="monospace" font-size="12">CHALLENGES</text>
   <text x="590" y="295" fill="#ffffff" font-family="monospace" font-size="22" font-weight="bold">9<tspan fill="#8b949e" font-size="14" font-weight="normal">/867</tspan></text>
 </svg>'''
 
-with open("htb-stats-template.svg", "w", encoding="utf-8") as f:
+with open("htb-stats.svg", "w", encoding="utf-8") as f:
     f.write(svg)
-print("htb-stats-template.svg berhasil dibuat dengan desain baru.")
+print("htb-stats.svg berhasil dibuat dengan logo HTB baru.")
