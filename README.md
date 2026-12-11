@@ -27,7 +27,7 @@
   </a>
   &nbsp;&nbsp;
   <a href="https://labs.cyberwarfare.live/credential/achievement/6b08d912ee190b6314d2eac7">
-    <img src="https://labs.cyberwarfare.live/credential/certificate/6b08d912ee190b6314d2eac7" alt="CSF Certification" width="130">
+    <img src="https://labs.cyberwarfare.live/credential/certificate/6b08d912ee190b6314d2eac7" alt="CSF Certification" width="120">
   </a>
   &nbsp;&nbsp;
   <a href="https://hackviser.com/verify?id=HV-CORE-MYCF40WK">
