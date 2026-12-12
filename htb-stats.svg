@@ -66,7 +66,7 @@
   <!-- KARTU 3 -->
   <rect x="570" y="100" width="260" height="200" rx="12" fill="url(#cardGrad)" stroke="#2d3b52" />
   <text x="590" y="135" fill="#8b949e" font-family="monospace" font-size="12">MACHINES</text>
-  <text x="590" y="165" fill="#ffffff" font-family="monospace" font-size="22" font-weight="bold">129<tspan fill="#8b949e" font-size="14" font-weight="normal">/565</tspan></text>
+  <text x="590" y="165" fill="#ffffff" font-family="monospace" font-size="22" font-weight="bold">131<tspan fill="#8b949e" font-size="14" font-weight="normal">/565</tspan></text>
   <line x1="590" y1="180" x2="810" y2="180" stroke="#2d3b52" stroke-width="1" />
   <text x="590" y="205" fill="#8b949e" font-family="monospace" font-size="12">SHERLOCKS</text>
   <text x="590" y="235" fill="#ffffff" font-family="monospace" font-size="22" font-weight="bold">2<tspan fill="#8b949e" font-size="14" font-weight="normal">/333</tspan></text>
