@@ -59,14 +59,14 @@
   <text x="425" y="200" fill="#a855f7" font-family="monospace" font-size="12" font-weight="bold" text-anchor="middle">PLATINUM TIER</text>
   <text x="425" y="230" fill="#ffffff" font-family="monospace" font-size="24" font-weight="bold" text-anchor="middle">#1443</text>
   <text x="315" y="245" fill="#8b949e" font-family="monospace" font-size="12">POINTS</text>
-  <text x="315" y="270" fill="#9fef00" font-family="monospace" font-size="20" font-weight="bold">189</text>
+  <text x="315" y="270" fill="#9fef00" font-family="monospace" font-size="20" font-weight="bold">207</text>
   <text x="535" y="245" fill="#8b949e" font-family="monospace" font-size="12" text-anchor="end">FLAGS</text>
   <text x="535" y="270" fill="#ffffff" font-family="monospace" font-size="20" font-weight="bold" text-anchor="end">12/18</text>
 
   <!-- KARTU 3 -->
   <rect x="570" y="100" width="260" height="200" rx="12" fill="url(#cardGrad)" stroke="#2d3b52" />
   <text x="590" y="135" fill="#8b949e" font-family="monospace" font-size="12">MACHINES</text>
-  <text x="590" y="165" fill="#ffffff" font-family="monospace" font-size="22" font-weight="bold">132<tspan fill="#8b949e" font-size="14" font-weight="normal">/565</tspan></text>
+  <text x="590" y="165" fill="#ffffff" font-family="monospace" font-size="22" font-weight="bold">133<tspan fill="#8b949e" font-size="14" font-weight="normal">/565</tspan></text>
   <line x1="590" y1="180" x2="810" y2="180" stroke="#2d3b52" stroke-width="1" />
   <text x="590" y="205" fill="#8b949e" font-family="monospace" font-size="12">SHERLOCKS</text>
   <text x="590" y="235" fill="#ffffff" font-family="monospace" font-size="22" font-weight="bold">2<tspan fill="#8b949e" font-size="14" font-weight="normal">/333</tspan></text>
